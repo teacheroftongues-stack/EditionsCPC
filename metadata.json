@@ -1,0 +1,5 @@
+{
+  "name": "Veo Video Generator ",
+  "description": "Generates a funny AI video using Google Veo where a target holder pulls a prank by moving the target as a dart approaches.",
+  "requestFramePermissions": []
+}
